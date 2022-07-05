@@ -1,6 +1,4 @@
-# Major Foci
-
-In addition to the Lesser Focus abilities, the Major foci get a passive ability that will trigger in specific situations to give Mana Regen to the wearer. The amplify on glyphs of the same school is doubled and there is no drawback. (If lesser foci are not in your version, drawback still apply) 
+In addition to the [[Lesser Spell Foci]] abilities, the Major foci get a passive ability that will trigger in specific situations to give Mana Regen to the wearer. The amplify on glyphs of the same school is doubled and there is no drawback. (If lesser foci are not in your version, drawback still apply) 
 
 ## Fire
 
