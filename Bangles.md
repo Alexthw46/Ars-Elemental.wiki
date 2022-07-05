@@ -14,7 +14,7 @@ Will add frost buildup on hit and give swim boost and speed boost in water.
 
 ## Air Bangle
 
-Will add bonus knockback on direct hits and give speed boost. (stronger and always, as opposed to the above)
+Will add bonus knockback on direct hits and give speed boost. (stronger and always active, as opposed to the above)
 
 ## Earth Bangle
 
