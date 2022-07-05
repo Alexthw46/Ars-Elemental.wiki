@@ -8,4 +8,7 @@ By default it ignores:
 * Players, unless augmented with Sensitive.
 
 Tier: 3
+
 Default Cost: 40
+
+[Demo](https://imgur.com/ee4Dk99)
