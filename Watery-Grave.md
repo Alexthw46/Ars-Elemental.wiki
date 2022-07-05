@@ -7,5 +7,9 @@ Interactions:
 Suggestion: If you are fighting far from water, cast it repeatedly or use the glyph twice in the same spell to deplete the air and then damage.
 
 Tier: 2
+
 Default Cost: 25
+
 Schools: Water
+
+[Demo](https://imgur.com/U7TYrnu)
