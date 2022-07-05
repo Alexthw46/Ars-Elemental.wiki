@@ -9,5 +9,7 @@ The effect of charm change depending on the target and have a chance to proc, wh
 The Necrotic Focus will boost the chances to succeed by 50% against undead monsters. 
 
 Tier: 2
+
 Default Cost: 30
+
 School: Anima
