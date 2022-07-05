@@ -1,5 +1,3 @@
-# Lesser Foci
-
 This tier of focus can be obtained pretty early in the progression. Will allow to unlock new abilites on existing glyphs and give a discount and amplify  on the glyphs of its school. As a drawback, it will also dampen glyphs from the other elemental schools.
 
 ## Fire
